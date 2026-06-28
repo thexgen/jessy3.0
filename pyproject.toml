@@ -1,0 +1,21 @@
+[project]
+name = "ai-knowledge-platform"
+version = "0.1.0"
+description = "Scaffold for a Python FastAPI AI knowledge base platform."
+readme = "README.md"
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+requires-python = ">=3.11"
+
+[project.dependencies]
+fastapi = "^0.111"
+uvicorn = { extras = ["standard"], version = "^0.23" }
+python-dotenv = "^1.0"
+SQLAlchemy = "^2.0"
+pydantic = "^2.7"
+qdrant-client = "^1.2"
+celery = "^5.4"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
